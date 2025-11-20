@@ -1,0 +1,106 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f0f2f5; /* Color de fondo gris suave tipo Dashboard */
+  color: #333;
+}
+
+/* Contenedor Principal */
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+.dashboard-header {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.dashboard-header h1 {
+  color: #4a90e2;
+  font-size: 2.5rem;
+}
+
+/* GRID RESPONSIVO (La parte más importante) */
+.facts-grid {
+  display: grid;
+  /* Esto crea columnas automáticas. Mínimo 300px, máximo lo que sobre */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+/* Estilos de la Tarjeta (Card) */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%; /* Para que todas tengan la misma altura visual */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.tag {
+  background-color: #e3f2fd;
+  color: #1976d2;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.date {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.card-body p {
+  line-height: 1.5;
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.card-footer {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* Mensajes de estado */
+.loading, .error {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+}
+
+.error {
+  color: #d32f2f;
+}
